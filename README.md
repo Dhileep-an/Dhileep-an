@@ -2,7 +2,7 @@
 
 <!-- AETHER // OS HEADER BANNER -->
 <a href="https://dhileep-an.github.io/" target="_blank">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:111827&height=220&section=header&text=AETHER%20//%20OS%20%E2%80%94%20DHILEEPAN%20ALAGIRI&fontSize=30&fontColor=00f5d4&fontAlignY=38&desc=SYS.NODE%3A%20CHENNAI-IN%20%2F%2F%20B.E.%20CSE%20%2728%20%2F%2F%20AI%2FML%2C%20CLOUD%20%26%20FULL-STACK&descSize=13&descAlignY=58&descColor=8b5cf6&animation=fadeIn" alt="AETHER // OS — Dhileepan Alagiri Header Banner" width="100%" />
+  <img src="./assets/aether-header.svg" width="100%" alt="AETHER // OS — Dhileepan Alagiri" />
 </a>
 
 <!-- INTERACTIVE TYPING TELEMETRY -->
@@ -83,23 +83,78 @@ STATUS   : [ ONLINE ] — Open for SWE, Backend, & Cloud Engineering Roles
 
 ## `03 // CORE MODULE ARCHIVE (FEATURED PROJECTS)`
 
-| Module ID | System & Description | Runtime Stack | Uplink |
-| :--- | :--- | :--- | :--- |
-| **`aether-os`** | **AETHER // OS Developer Portfolio** — Zero-dependency modular web portfolio built as a browser-based OS featuring a neural particle canvas, interactive bash terminal, `Ctrl+K` command palette, and live resume generator. | `HTML5` · `CSS3` · `ES6+` · `Canvas API` · `GitHub Pages` | [Live OS](https://dhileep-an.github.io/) · [Source](https://github.com/Dhileep-an/Dhileep-an.github.io) |
-| **`seismopulse`** | **SeismoPulse** — Real-time USGS seismic telemetry dashboard, Earthquake Early Warning (EEW) P-wave/S-wave simulator, and Omori-Utsu / Reasenberg-Jones Poisson aftershock forecasting engine. | `React` · `TypeScript` · `Tailwind CSS` · `Leaflet` · `FastAPI` · `NumPy` · `SciPy` | [Live App](https://seismopulse.onrender.com) · [Source](https://github.com/Dhileep-an/seismopulse) |
-| **`aero-drive`** | **Aero Drive (Cloud File Manager)** — Full-stack cloud storage & file management system with JWT auth, hierarchical directory navigation, 100 MB Multer uploads, share links, and metadata inspection. | `React` · `TypeScript` · `Tailwind CSS` · `Express` · `SQLite` · `Multer` | [Live App](https://cloud-file-manager-1.onrender.com) · [Source](https://github.com/Dhileep-an/Cloud-file-manager-) |
-| **`last-wave`** | **Last Wave** — Hybrid local + streaming Android audio player featuring a dark neon aesthetic, synchronized waveform visuals, and Morse-code-inspired branding accents. | `Jetpack Media3` · `ExoPlayer` · `Kotlin` · `Audio UI` | [GitHub](https://github.com/Dhileep-an) |
-| **`local-rag`** | **Local AI Coding & RAG Assistant** — 100% offline local LLM inference & vector retrieval workflow tuned for constrained hardware environments on Linux Mint Xfce. | `Ollama` · `phi3:mini` · `qwen2.5-coder:3b` · `nomic-embed-text` · `Python` | [GitHub](https://github.com/Dhileep-an) |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Module ID</th>
+      <th align="left">System &amp; Description</th>
+      <th align="left">Runtime Stack</th>
+      <th align="left">Uplink</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>aether-os</code></td>
+      <td><strong>AETHER // OS Developer Portfolio</strong> — Zero-dependency modular web portfolio built as a browser-based OS featuring a neural particle canvas, interactive bash terminal, <code>Ctrl+K</code> command palette, and live resume generator.</td>
+      <td><code>HTML5</code> · <code>CSS3</code> · <code>ES6+</code> · <code>Canvas API</code> · <code>GitHub Pages</code></td>
+      <td><a href="https://dhileep-an.github.io/">Live OS</a> · <a href="https://github.com/Dhileep-an/Dhileep-an.github.io">Source</a></td>
+    </tr>
+    <tr>
+      <td><code>seismopulse</code></td>
+      <td><strong>SeismoPulse</strong> — Real-time USGS seismic telemetry dashboard, Earthquake Early Warning (EEW) P-wave/S-wave simulator, and Omori-Utsu / Reasenberg-Jones Poisson aftershock forecasting engine.</td>
+      <td><code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Leaflet</code> · <code>FastAPI</code> · <code>NumPy</code> · <code>SciPy</code></td>
+      <td><a href="https://seismopulse.onrender.com">Live App</a> · <a href="https://github.com/Dhileep-an/seismopulse">Source</a></td>
+    </tr>
+    <tr>
+      <td><code>aero-drive</code></td>
+      <td><strong>Aero Drive (Cloud File Manager)</strong> — Full-stack cloud storage &amp; file management system with JWT auth, hierarchical directory navigation, 100 MB Multer uploads, share links, and metadata inspection.</td>
+      <td><code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Express</code> · <code>SQLite</code> · <code>Multer</code></td>
+      <td><a href="https://cloud-file-manager-1.onrender.com">Live App</a> · <a href="https://github.com/Dhileep-an/Cloud-file-manager-">Source</a></td>
+    </tr>
+    <tr>
+      <td><code>last-wave</code></td>
+      <td><strong>Last Wave</strong> — Hybrid local + streaming Android audio player featuring a dark neon aesthetic, synchronized waveform visuals, and Morse-code-inspired branding accents.</td>
+      <td><code>Jetpack Media3</code> · <code>ExoPlayer</code> · <code>Kotlin</code> · <code>Audio UI</code></td>
+      <td><a href="https://github.com/Dhileep-an">GitHub</a></td>
+    </tr>
+    <tr>
+      <td><code>local-rag</code></td>
+      <td><strong>Local AI Coding &amp; RAG Assistant</strong> — 100% offline local LLM inference &amp; vector retrieval workflow tuned for constrained hardware environments on Linux Mint Xfce.</td>
+      <td><code>Ollama</code> · <code>phi3:mini</code> · <code>qwen2.5-coder:3b</code> · <code>nomic-embed-text</code> · <code>Python</code></td>
+      <td><a href="https://github.com/Dhileep-an">GitHub</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
-<summary><code>[+] EXPAND SECONDARY KERNEL MODULES (IoT &amp; ML ARCHIVE)</code></summary>
+<summary>[+] EXPAND SECONDARY KERNEL MODULES (IoT &amp; ML ARCHIVE)</summary>
 
 <br />
 
-| Module ID | System & Description | Runtime Stack | Uplink |
-| :--- | :--- | :--- | :--- |
-| **`iot-water`** | **IoT Water Quality Monitoring System** — Real-time water quality telemetry using analog signal amplification and the Blynk IoT Cloud dashboard for live monitoring and remote control hooks. | `Blynk IoT Cloud` · `Embedded Sensors` · `Signal Amplification` · `C / IoT` | [GitHub](https://github.com/Dhileep-an) |
-| **`eq-damage-ml`** | **Earthquake Damage Prediction** — Supervised machine learning pipeline trained on structural and seismic datasets to classify post-seismic building damage severity grades. | `Python` · `Supervised ML` · `Feature Engineering` · `Data Preprocessing` | [GitHub](https://github.com/Dhileep-an) |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Module ID</th>
+      <th align="left">System &amp; Description</th>
+      <th align="left">Runtime Stack</th>
+      <th align="left">Uplink</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>iot-water</code></td>
+      <td><strong>IoT Water Quality Monitoring System</strong> — Real-time water quality telemetry using analog signal amplification and the Blynk IoT Cloud dashboard for live monitoring and remote control hooks.</td>
+      <td><code>Blynk IoT Cloud</code> · <code>Embedded Sensors</code> · <code>Signal Amplification</code> · <code>C / IoT</code></td>
+      <td><a href="https://github.com/Dhileep-an">GitHub</a></td>
+    </tr>
+    <tr>
+      <td><code>eq-damage-ml</code></td>
+      <td><strong>Earthquake Damage Prediction</strong> — Supervised machine learning pipeline trained on structural and seismic datasets to classify post-seismic building damage severity grades.</td>
+      <td><code>Python</code> · <code>Supervised ML</code> · <code>Feature Engineering</code> · <code>Data Preprocessing</code></td>
+      <td><a href="https://github.com/Dhileep-an">GitHub</a></td>
+    </tr>
+  </tbody>
+</table>
 
 </details>
 
@@ -157,6 +212,6 @@ STATUS   : [ ONLINE ] — Open for SWE, Backend, & Cloud Engineering Roles
 <div align="center">
 
 <!-- FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:0f172a,100:090d16&height=110&section=footer&text=AETHER%20%2F%2F%20OS%20%C2%B7%20SYS%3AONLINE&fontSize=14&fontColor=00f5d4&fontAlignY=72" alt="AETHER // OS Footer" width="100%" />
+<img src="./assets/aether-footer.svg" width="100%" alt="AETHER // OS :: SYS.ONLINE" />
 
 </div>
