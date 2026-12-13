@@ -56,16 +56,25 @@ STATUS   : [ ONLINE ] — Open for SWE, Backend, & Cloud Engineering Roles
 <div align="center">
 
 <a href="https://github.com/Dhileep-an" target="_blank">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Dhileep-an&show_icons=true&hide_border=false&bg_color=090d16&title_color=00f5d4&text_color=e2e8f0&icon_color=38bdf8&border_color=1e293b" alt="Dhileep-an GitHub Telemetry Stats Card" />
-</a>
-<a href="https://github.com/Dhileep-an" target="_blank">
-  <img height="175" src="https://streak-stats.demolab.com/?user=Dhileep-an&hide_border=false&background=090d16&border=1e293b&stroke=1e293b&ring=00f5d4&fire=8b5cf6&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=00f5d4&sideLabels=38bdf8&dates=94a3b8" alt="Dhileep-an GitHub Commit Streak Stats" />
+  <img src="./assets/0-profile-details.svg" alt="Dhileep-an GitHub Profile Details & Contribution Telemetry" width="760" />
 </a>
 
-<br /><br />
+<br />
 
 <a href="https://github.com/Dhileep-an" target="_blank">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhileep-an&layout=compact&hide_border=false&bg_color=090d16&title_color=00f5d4&text_color=e2e8f0&border_color=1e293b" alt="Dhileep-an Top Languages Telemetry" />
+  <img src="./assets/3-stats.svg" alt="Dhileep-an GitHub General Stats Telemetry" width="375" />
+</a>
+<a href="https://github.com/Dhileep-an" target="_blank">
+  <img src="./assets/4-productive-time.svg" alt="Dhileep-an Productive Time Telemetry" width="375" />
+</a>
+
+<br />
+
+<a href="https://github.com/Dhileep-an" target="_blank">
+  <img src="./assets/2-most-commit-language.svg" alt="Dhileep-an Top Languages by Commit" width="375" />
+</a>
+<a href="https://github.com/Dhileep-an" target="_blank">
+  <img src="./assets/1-repos-per-language.svg" alt="Dhileep-an Top Languages by Repository" width="375" />
 </a>
 
 </div>

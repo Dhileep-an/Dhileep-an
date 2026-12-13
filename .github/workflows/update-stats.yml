@@ -1,0 +1,100 @@
+name: Update GitHub Telemetry
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/update-stats.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Generate GitHub profile summary SVG cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          THEME: tokyonight
+          UTC_OFFSET: 5.5
+          AUTO_PUSH: false
+
+      - name: Theme SVG cards to AETHER // OS palette and move to ./assets/
+        run: |
+          mkdir -p assets
+          python3 - <<'PYEOF'
+          import glob, os, re, shutil
+
+          src_dir = "profile-summary-card-output/tokyonight"
+          if not os.path.isdir(src_dir):
+              candidates = glob.glob("profile-summary-card-output/*/*.svg")
+              if not candidates:
+                  raise SystemExit("No generated SVG cards found in profile-summary-card-output/")
+              src_dir = os.path.dirname(candidates[0])
+
+          # Map Tokyo Night SVG colors to AETHER // OS palette (#090d16 / #00f5d4 / #8b5cf6)
+          palette_map = {
+              "#1a1b27": "#090d16",
+              "#1a1b26": "#090d16",
+              "#70a5fd": "#00f5d4",
+              "#7aa2f7": "#00f5d4",
+              "#38bdae": "#00f5d4",
+              "#9ece6a": "#00f5d4",
+              "#bf91f3": "#8b5cf6",
+              "#bb9af7": "#8b5cf6",
+              "#7dcfff": "#38bdf8",
+              "#2ac3de": "#38bdf8",
+              "#a9b1d6": "#e2e8f0",
+              "#c0caf5": "#e2e8f0",
+              "#414868": "#1e293b",
+              "#565f89": "#1e293b",
+              "#e4e2e2": "#1e293b",
+          }
+          pattern = re.compile("|".join(re.escape(k) for k in palette_map), re.IGNORECASE)
+
+          for svg_path in sorted(glob.glob(os.path.join(src_dir, "*.svg"))):
+              with open(svg_path, "r", encoding="utf-8") as f:
+                  content = f.read()
+              content = pattern.sub(lambda m: palette_map[m.group(0).lower()], content)
+              content = content.replace('stroke="#090d16"', 'stroke="#1e293b"')
+              out_path = os.path.join("assets", os.path.basename(svg_path))
+              with open(out_path, "w", encoding="utf-8") as f:
+                  f.write(content)
+              print(f"Wrote {out_path}")
+
+          shutil.rmtree("profile-summary-card-output", ignore_errors=True)
+          PYEOF
+
+      - name: Commit and push updated SVG telemetry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf /tmp/aether-assets
+          mkdir -p /tmp/aether-assets
+          cp assets/*.svg /tmp/aether-assets/
+          git reset --hard HEAD
+          git pull --rebase origin main
+          mkdir -p assets
+          cp /tmp/aether-assets/*.svg assets/
+          rm -rf profile-summary-card-output /tmp/aether-assets
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(telemetry): update AETHER // OS SVG stats [skip ci]"
+            git push origin HEAD:main
+          else
+            echo "No telemetry SVG changes detected."
+          fi
