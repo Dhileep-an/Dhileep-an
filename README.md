@@ -112,8 +112,8 @@ STATUS   : [ ONLINE ] — Open for SWE, Backend, & Cloud Engineering Roles
       <td><a href="https://cloud-file-manager-1.onrender.com">Live App</a> · <a href="https://github.com/Dhileep-an/Cloud-file-manager-">Source</a></td>
     </tr>
     <tr>
-      <td><code>last-wave</code></td>
-      <td><strong>Last Wave</strong> — Hybrid local + streaming Android audio player featuring a dark neon aesthetic, synchronized waveform visuals, and Morse-code-inspired branding accents.</td>
+      <td><code>lost-whale</code></td>
+      <td><strong>Lost Whale</strong> — Hybrid local + streaming Android audio player featuring a dark neon aesthetic, synchronized waveform visuals, and Morse-code-inspired branding accents.</td>
       <td><code>Jetpack Media3</code> · <code>ExoPlayer</code> · <code>Kotlin</code> · <code>Audio UI</code></td>
       <td><a href="https://github.com/Dhileep-an">GitHub</a></td>
     </tr>
